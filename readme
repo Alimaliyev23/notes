@@ -1,0 +1,37 @@
+# 📝 Notes API (Node.js & Express)
+
+Bu layihə, qeydlərin (notların) idarə olunması üçün hazırlanmış təmiz və strukturlu bir **Backend REST API** tətbiqidir. Layihədə professional **Layered Architecture (Controller-Service-Model)** memarlığı tətbiq olunmuşdur.
+
+## 🚀 Texnologiyalar
+
+- **Runtime:** Node.js
+- **Framework:** Express.js
+- **Database:** MongoDB (via Mongoose)
+- **Environment Management:** Dotenv / Dotenvx
+
+## 🛠️ Layihə Struktur (Architecture)
+
+Layihə genişləndirilə bilən və təmiz kod (Clean Code) prinsiplərinə uyğun olaraq aşağıdakı laylara bölünmüşdür:
+
+- **Routes:** Sorğuları qarşılayır və uyğun nəzarətçiyə ötürür.
+- **Controllers:** HTTP istək və cavablarını (`req`, `res`) idarə edir.
+- **Services:** Biznes məntiqini və verilənlər bazası əməliyyatlarını icra edir.
+- **Models:** Verilənlər bazası üçün Mongoose şemalarını təyin edir.
+
+## 🛣️ API Endpoints (Sorğular)
+
+| Metod      | Endpoint         | Açıqlama                         |
+| :--------- | :--------------- | :------------------------------- |
+| **GET**    | `/api/notes`     | Bütün qeydləri gətirir           |
+| **GET**    | `/api/notes/:id` | ID-yə görə tək bir qeydi gətirir |
+| **POST**   | `/api/notes`     | Yeni qeyd yaradır                |
+| **PUT**    | `/api/notes/:id` | Mövcud qeydi yeniləyir           |
+| **DELETE** | `/api/notes/:id` | Qeydi bazadan silir              |
+
+## 💻 Layihəni Lokal Kompüterdə Başlatmaq
+
+1. **Repozitoriyanı klonlayın:**
+   ```bash
+   git clone <bura_öz_github_linkini_yaz>
+   cd notes
+   ```
